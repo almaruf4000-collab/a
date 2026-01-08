@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Birthday Wish</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+            /* PICTURE: You can replace the gradient below with a background image */
+            background: linear-gradient(45deg, #2d3436, #000000); 
+            position: relative;
+        }
+
+        /* Background Decorative Image */
+        .bg-decoration {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            opacity: 0.2;
+            object-fit: cover;
+            z-index: 1;
+            /* */
+        }
+
+        .main-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 50px 30px;
+            border-radius: 40px;
+            text-align: center;
+            box-shadow: 0 25px 45px rgba(0,0,0,0.5);
+            width: 90%;
+            max-width: 450px;
+            z-index: 10;
+            border-top: 1px solid rgba(255,255,255,0.5);
+            border-left: 1px solid rgba(255,255,255,0.5);
+        }
+
+        .profile-area {
+            position: relative;
+            width: 160px;
+            height: 160px;
+            margin: 0 auto 30px;
+        }
+
+        .profile-img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid gold;
+            box-shadow: 0 0 20px gold;
+            /* */
+        }
+
+        .crown-icon {
+            position: absolute;
+            top: -25px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            /* */
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: gold;
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #eee;
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+
+        .glow-btn {
+            padding: 15px 40px;
+            background: gold;
+            border: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: 0.4s;
+            box-shadow: 0 0 15px gold;
+        }
+
+        .glow-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 30px gold;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-card">
+        <div class="profile-area">
+            <img src="https://img.icons8.com/color/96/crown.png" class="crown-icon">
+            
+            <img src="1000029262.jpg" alt="Birthday Image" class="profile-img">
+        </div>
+
+        <h1>Happy Birthday</h1>
+        <p>May your special day be filled with golden moments and endless joy!</p>
+
+        <button class="glow-btn" onclick="celebrate()">CELEBRATE ✨</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script>
+        function celebrate() {
+            confetti({
+                particleCount: 150,
+                spread: 70,
+                origin: { y: 0.6 },
+                colors: ['#FFD700', '#FFFFFF', '#FFA500']
+            });
+        }
+    </script>
+</body>
+</html>
